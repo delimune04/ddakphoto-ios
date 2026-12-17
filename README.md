@@ -2,7 +2,7 @@
 
 사진을 원하는 최대 용량과 크기에 맞춰 JPG로 만드는 iPhone 앱입니다. iOS 17 이상, 한국어 UI, 한 번 구매하는 유료 앱을 목표로 합니다. 한국 가격 목표는 2,200원이며 실제 가격 선택은 App Store Connect에서 확인해야 합니다.
 
-사용자는 개발자 가입 계정과 iPhone이 있고 Mac은 없습니다. [공개 소스 저장소](https://github.com/delimune04/ddakphoto-ios)의 GitHub macOS 실행 환경에서 iOS 빌드·테스트·실제 앱 화면 캡처를 완료했습니다. [iPhone만 있을 때의 클라우드 출시 경로](docs/cloud-build.md)에 Apple API 키와 GitHub secrets 설정부터 TestFlight·심사 제출까지 정리했습니다.
+**상태: 출시 준비 중.** GitHub의 macOS 실행 환경에서 iOS 빌드, XCTest, 실제 앱 화면 캡처까지 확인했고, 서명·TestFlight 실기기 확인·App Store 제출은 아직 하지 않았습니다. Mac 없이 iPhone만으로 개발하는 과정이라, Apple API 키와 GitHub secrets 설정부터 TestFlight·심사 제출까지의 순서를 [iPhone만 있을 때의 클라우드 출시 경로](docs/cloud-build.md)에 정리했습니다.
 
 공개 페이지: [지원](https://ddakphoto-support.sp040122.chatgpt.site/support.html) · [개인정보처리방침](https://ddakphoto-support.sp040122.chatgpt.site/privacy.html). 지원 이메일은 `sp040122@gmail.com`입니다.
 
